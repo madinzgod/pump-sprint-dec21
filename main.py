@@ -23,8 +23,8 @@ SOL = 1_000_000_000
 # --- entry signal (recent window) ---
 WINDOW_SEC = 120          # flow window length
 ENTRY_MODE = "mom"        # "dip", "mom" or "both"
-MIN_BUYERS = 75           # distinct buyers inside the window
-MIN_NET_SOL = 6.0         # net buy flow inside the window, SOL
+MIN_BUYERS = 70           # distinct buyers inside the window
+MIN_NET_SOL = 5.0         # net buy flow inside the window, SOL
 MIN_BUY_SELL = 6.0        # buy SOL / sell SOL inside the window
 MAX_WHALE_SHARE = 0.45    # biggest single buyer share of window buys
 MIN_REAL_SOL = 4.0        # real quote reserves floor
@@ -35,10 +35,10 @@ DIP_FRAC = 0.68           # dip entry: price at most this share of peak
 DIP_MIN_PEAK_REAL = 14.0  # peak real reserves the coin must have reached
 
 # --- sizing ---
-TARGET_FRAC = 0.45        # target cost per coin, fraction of equity
-TARGET_CAP_SOL = 3.5
+TARGET_FRAC = 0.32        # target cost per coin, fraction of equity
+TARGET_CAP_SOL = 2.5
 DEPLOY_FRAC = 0.88        # max share of equity deployed at once
-ADD_EVERY_SLOTS = 30      # throttle ladder adds (tx fees are per order)
+ADD_EVERY_SLOTS = 15      # throttle ladder adds (tx fees are per order)
 ADD_MIN_GAIN = 1.03       # pyramid only while price above avg cost x this
 MIN_ADD_SOL = 0.04
 
