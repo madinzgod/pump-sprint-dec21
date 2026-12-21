@@ -35,10 +35,10 @@ DIP_FRAC = 0.68           # dip entry: price at most this share of peak
 DIP_MIN_PEAK_REAL = 14.0  # peak real reserves the coin must have reached
 
 # --- sizing ---
-TARGET_FRAC = 0.18        # target cost per coin, fraction of equity
-TARGET_CAP_SOL = 1.5
+TARGET_FRAC = 0.35        # target cost per coin, fraction of equity
+TARGET_CAP_SOL = 3.0
 DEPLOY_FRAC = 0.88        # max share of equity deployed at once
-ADD_EVERY_SLOTS = 30      # throttle ladder adds (tx fees are per order)
+ADD_EVERY_SLOTS = 1      # throttle ladder adds (tx fees are per order)
 ADD_MIN_GAIN = 1.03       # pyramid only while price above avg cost x this
 MIN_ADD_SOL = 0.04
 
