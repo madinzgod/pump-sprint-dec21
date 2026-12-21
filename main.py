@@ -23,9 +23,9 @@ SOL = 1_000_000_000
 # --- entry signal (recent window) ---
 WINDOW_SEC = 120          # flow window length
 ENTRY_MODE = "mom"        # "dip", "mom" or "both"
-MIN_BUYERS = 55           # distinct buyers inside the window
-MIN_NET_SOL = 3.0         # net buy flow inside the window, SOL
-MIN_BUY_SELL = 4.0        # buy SOL / sell SOL inside the window
+MIN_BUYERS = 60           # distinct buyers inside the window
+MIN_NET_SOL = 4.0         # net buy flow inside the window, SOL
+MIN_BUY_SELL = 5.0        # buy SOL / sell SOL inside the window
 MAX_WHALE_SHARE = 0.45    # biggest single buyer share of window buys
 MIN_REAL_SOL = 4.0        # real quote reserves floor
 MAX_REAL_SOL = 60.0       # real quote reserves ceiling (completion ~85)
@@ -35,19 +35,19 @@ DIP_FRAC = 0.68           # dip entry: price at most this share of peak
 DIP_MIN_PEAK_REAL = 14.0  # peak real reserves the coin must have reached
 
 # --- sizing ---
-TARGET_FRAC = 0.28        # target cost per coin, fraction of equity
-TARGET_CAP_SOL = 2.2
+TARGET_FRAC = 0.18        # target cost per coin, fraction of equity
+TARGET_CAP_SOL = 1.5
 DEPLOY_FRAC = 0.88        # max share of equity deployed at once
 ADD_EVERY_SLOTS = 30      # throttle ladder adds (tx fees are per order)
 ADD_MIN_GAIN = 1.03       # pyramid only while price above avg cost x this
 MIN_ADD_SOL = 0.04
 
 # --- exits ---
-TRAIL_FRAC = 0.80         # sell all below this share of peak since entry
-STOP_FRAC = 0.85          # sell all below this share of average cost
-HARVEST_MULT = 1.6        # first harvest multiple of average cost
-HARVEST_SHARE = 0.40
-HARVEST2_MULT = 2.6       # second harvest multiple
+TRAIL_FRAC = 0.88         # sell all below this share of peak since entry
+STOP_FRAC = 0.92          # sell all below this share of average cost
+HARVEST_MULT = 1.35       # first harvest multiple of average cost
+HARVEST_SHARE = 0.60
+HARVEST2_MULT = 2.0       # second harvest multiple
 HARVEST2_SHARE = 0.50
 MAX_HOLD_SEC = 1800       # time stop when not running
 FLOW_DEAD_BUYERS = 4      # window buyers below this = crowd gone
